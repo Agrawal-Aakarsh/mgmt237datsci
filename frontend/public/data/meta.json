@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-05-19T10:31:43.766035",
+  "generated_at": "2026-05-19T10:38:27.912175",
   "neighborhoods": [
     "Mission",
     "SoMa",
     "Hayes Valley"
   ],
   "stats": {
-    "total_businesses": 270,
-    "total_incidents": 3155,
-    "total_stops": 10,
-    "high_risk_stops": 10
+    "total_businesses": 6465,
+    "total_incidents": 4875,
+    "total_stops": 23,
+    "high_risk_stops": 23
   }
 }

@@ -11,7 +11,7 @@
         ]
       },
       "properties": {
-        "name": "16th St Mission",
+        "name": "16th St Mission BART",
         "type": "Muni",
         "neighborhood": "Mission",
         "incident_count": 466,
@@ -28,7 +28,7 @@
         ]
       },
       "properties": {
-        "name": "24th St Mission",
+        "name": "24th St Mission BART",
         "type": "Muni",
         "neighborhood": "Mission",
         "incident_count": 134,
@@ -45,7 +45,7 @@
         ]
       },
       "properties": {
-        "name": "Civic Center",
+        "name": "Civic Center BART",
         "type": "Muni",
         "neighborhood": "SoMa",
         "incident_count": 198,
@@ -62,7 +62,7 @@
         ]
       },
       "properties": {
-        "name": "Powell St",
+        "name": "Powell St BART",
         "type": "Muni",
         "neighborhood": "SoMa",
         "incident_count": 221,
@@ -79,10 +79,231 @@
         ]
       },
       "properties": {
-        "name": "Montgomery St",
+        "name": "Montgomery St BART",
         "type": "Muni",
         "neighborhood": "SoMa",
         "incident_count": 26,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4194,
+          37.7651
+        ]
+      },
+      "properties": {
+        "name": "16th & Mission (Muni)",
+        "type": "Muni",
+        "neighborhood": "Mission",
+        "incident_count": 409,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.418,
+          37.7524
+        ]
+      },
+      "properties": {
+        "name": "24th & Mission (Muni)",
+        "type": "Muni",
+        "neighborhood": "Mission",
+        "incident_count": 122,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4185,
+          37.749
+        ]
+      },
+      "properties": {
+        "name": "Mission & Cesar Chavez",
+        "type": "Muni",
+        "neighborhood": "Mission",
+        "incident_count": 77,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.419,
+          37.76
+        ]
+      },
+      "properties": {
+        "name": "Mission & 18th St",
+        "type": "Muni",
+        "neighborhood": "Mission",
+        "incident_count": 137,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4216,
+          37.7647
+        ]
+      },
+      "properties": {
+        "name": "Valencia & 16th St",
+        "type": "Muni",
+        "neighborhood": "Mission",
+        "incident_count": 299,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3947,
+          37.7765
+        ]
+      },
+      "properties": {
+        "name": "4th & King (Caltrain)",
+        "type": "Muni",
+        "neighborhood": "SoMa",
+        "incident_count": 60,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4078,
+          37.7836
+        ]
+      },
+      "properties": {
+        "name": "Market & 5th (Muni)",
+        "type": "Muni",
+        "neighborhood": "SoMa",
+        "incident_count": 279,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4063,
+          37.7845
+        ]
+      },
+      "properties": {
+        "name": "Market & 4th (Muni)",
+        "type": "Muni",
+        "neighborhood": "SoMa",
+        "incident_count": 182,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4037,
+          37.7813
+        ]
+      },
+      "properties": {
+        "name": "SoMa / Howard & 4th",
+        "type": "Muni",
+        "neighborhood": "SoMa",
+        "incident_count": 46,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.407,
+          37.7767
+        ]
+      },
+      "properties": {
+        "name": "Folsom & 7th St",
+        "type": "Muni",
+        "neighborhood": "SoMa",
+        "incident_count": 93,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4262,
+          37.776
+        ]
+      },
+      "properties": {
+        "name": "Hayes & Laguna",
+        "type": "Muni",
+        "neighborhood": "Hayes Valley",
+        "incident_count": 50,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4245,
+          37.7762
+        ]
+      },
+      "properties": {
+        "name": "Hayes & Octavia",
+        "type": "Muni",
+        "neighborhood": "Hayes Valley",
+        "incident_count": 77,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4197,
+          37.7752
+        ]
+      },
+      "properties": {
+        "name": "Market & Van Ness",
+        "type": "Muni",
+        "neighborhood": "Hayes Valley",
+        "incident_count": 184,
         "risk": "high"
       }
     },

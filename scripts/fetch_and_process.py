@@ -159,35 +159,37 @@ def fetch_incidents():
 
 
 def fetch_transit_stops():
-    path = RAW_DIR / "muni_stops.csv"
-    if not is_stale(path):
-        print("  (cached) muni_stops.csv")
-        return pd.read_csv(path)
-    print("  Fetching SFMTA transit stops…")
-    # SF Open Data has individual stop records
-    url = (
-        "https://data.sfgov.org/resource/t7ri-5mpc.json"
-        "?$limit=10000"
-        "&$select=stop_id,stop_name,stop_lat,stop_lon"
-    )
-    r = requests.get(url, timeout=60)
-    if r.status_code != 200:
-        # fallback: use hardcoded representative stops if API differs
-        print("    SFMTA stops API unavailable, using BART stations only")
-        df = pd.DataFrame(BART_STATIONS).rename(columns={"lat": "stop_lat", "lon": "stop_lon"})
-        df["stop_id"] = range(len(df))
-        df["stop_name"] = df["name"]
-        df["type"] = "BART"
-        df.to_csv(path, index=False)
-        return df
-    stops = r.json()
+    # Key Muni + BART stops in Mission, SoMa, Hayes Valley
+    # (SFMTA GTFS requires a license download; hardcoding representative stops)
+    stops = [
+        # BART stations
+        {"stop_name": "16th St Mission BART", "stop_lat": 37.7650, "stop_lon": -122.4197, "type": "BART"},
+        {"stop_name": "24th St Mission BART", "stop_lat": 37.7522, "stop_lon": -122.4183, "type": "BART"},
+        {"stop_name": "Civic Center BART",    "stop_lat": 37.7797, "stop_lon": -122.4138, "type": "BART"},
+        {"stop_name": "Powell St BART",        "stop_lat": 37.7844, "stop_lon": -122.4079, "type": "BART"},
+        {"stop_name": "Montgomery St BART",    "stop_lat": 37.7893, "stop_lon": -122.4013, "type": "BART"},
+        {"stop_name": "Embarcadero BART",      "stop_lat": 37.7929, "stop_lon": -122.3966, "type": "BART"},
+        # Muni — Mission
+        {"stop_name": "16th & Mission (Muni)", "stop_lat": 37.7651, "stop_lon": -122.4194, "type": "Muni"},
+        {"stop_name": "24th & Mission (Muni)", "stop_lat": 37.7524, "stop_lon": -122.4180, "type": "Muni"},
+        {"stop_name": "Mission & Cesar Chavez","stop_lat": 37.7490, "stop_lon": -122.4185, "type": "Muni"},
+        {"stop_name": "Mission & 18th St",     "stop_lat": 37.7600, "stop_lon": -122.4190, "type": "Muni"},
+        {"stop_name": "Valencia & 16th St",    "stop_lat": 37.7647, "stop_lon": -122.4216, "type": "Muni"},
+        # Muni — SoMa
+        {"stop_name": "4th & King (Caltrain)", "stop_lat": 37.7765, "stop_lon": -122.3947, "type": "Muni"},
+        {"stop_name": "Market & 5th (Muni)",   "stop_lat": 37.7836, "stop_lon": -122.4078, "type": "Muni"},
+        {"stop_name": "Market & 4th (Muni)",   "stop_lat": 37.7845, "stop_lon": -122.4063, "type": "Muni"},
+        {"stop_name": "SoMa / Howard & 4th",   "stop_lat": 37.7813, "stop_lon": -122.4037, "type": "Muni"},
+        {"stop_name": "Folsom & 7th St",       "stop_lat": 37.7767, "stop_lon": -122.4070, "type": "Muni"},
+        # Muni — Hayes Valley
+        {"stop_name": "Hayes & Laguna",        "stop_lat": 37.7760, "stop_lon": -122.4262, "type": "Muni"},
+        {"stop_name": "Hayes & Octavia",       "stop_lat": 37.7762, "stop_lon": -122.4245, "type": "Muni"},
+        {"stop_name": "Market & Van Ness",     "stop_lat": 37.7752, "stop_lon": -122.4197, "type": "Muni"},
+        {"stop_name": "Fell & Divisadero",     "stop_lat": 37.7742, "stop_lon": -122.4376, "type": "Muni"},
+    ]
     df = pd.DataFrame(stops)
-    for col in ["stop_lat", "stop_lon"]:
-        df[col] = pd.to_numeric(df[col], errors="coerce")
-    df = df.dropna(subset=["stop_lat", "stop_lon"])
-    df["type"] = "Muni"
-    df.to_csv(path, index=False)
-    print(f"    Downloaded {len(df):,} Muni stops")
+    df["stop_id"] = range(len(df))
+    print(f"    {len(df)} transit stops (Muni + BART) across 3 neighborhoods")
     return df
 
 
@@ -197,40 +199,35 @@ def process_businesses(raw: pd.DataFrame) -> list:
     print("  Processing business clusters…")
     df = raw.copy()
 
-    # Normalize column names (SF Open Data uses various casings)
-    df.columns = [c.strip().lower().replace(" ", "_") for c in df.columns]
-
-    # Find lat/lon columns
-    lat_col = next((c for c in df.columns if "lat" in c), None)
-    lon_col = next((c for c in df.columns if "lon" in c or "lng" in c), None)
-
-    if lat_col is None or lon_col is None:
-        # Try parsing from location column
-        if "business_location" in df.columns:
-            loc = df["business_location"].str.extract(r"\((-?\d+\.\d+),\s*(-?\d+\.\d+)\)")
-            df["lat"] = pd.to_numeric(loc[0], errors="coerce")
-            df["lon"] = pd.to_numeric(loc[1], errors="coerce")
-        else:
-            print("    WARNING: No lat/lon columns found in business data")
-            return _mock_businesses()
+    # SF Business Registry: Business Location is "POINT (lon lat)" format
+    if "Business Location" in df.columns:
+        # Extract lon, lat from "POINT (-122.xxx 37.xxx)"
+        loc = df["Business Location"].str.extract(r"POINT \((-?\d+\.?\d*)\s+(-?\d+\.?\d*)\)")
+        df["lon"] = pd.to_numeric(loc[0], errors="coerce")
+        df["lat"] = pd.to_numeric(loc[1], errors="coerce")
     else:
-        df["lat"] = pd.to_numeric(df[lat_col], errors="coerce")
-        df["lon"] = pd.to_numeric(df[lon_col], errors="coerce")
+        print("    WARNING: No Business Location column — using mock data")
+        return _mock_businesses()
 
     df = df.dropna(subset=["lat", "lon"])
-    df = df[(df["lat"].between(37.7, 37.82)) & (df["lon"].between(-122.52, -122.35))]
+    df = df[(df["lat"].between(37.68, 37.83)) & (df["lon"].between(-122.53, -122.35))]
 
-    # Filter to service industries
-    naics_col = next((c for c in df.columns if "naics" in c and "code" in c and "desc" not in c), None)
-    naics_desc_col = next((c for c in df.columns if "naics" in c and "desc" in c), None)
-    if naics_col:
-        df["naics_str"] = df[naics_col].astype(str)
-        mask = df["naics_str"].str[:3].isin([p[:3] for p in SERVICE_NAICS_PREFIXES])
+    # Filter to service industries by NAICS code prefix
+    service_prefixes = tuple(p[:3] for p in SERVICE_NAICS_PREFIXES)
+    if "NAICS Code" in df.columns:
+        df["naics_str"] = df["NAICS Code"].astype(str).str[:3]
+        mask = df["naics_str"].isin(service_prefixes)
         df = df[mask]
-    elif naics_desc_col:
-        kw = ["restaurant", "bar", "food", "drink", "hotel", "retail", "store", "shop", "personal"]
+    elif "NAICS Code Description" in df.columns:
+        kw = ["restaurant", "bar", "food", "drink", "beverage", "hotel", "retail",
+              "store", "shop", "personal care", "amusement", "recreation"]
         pat = "|".join(kw)
-        df = df[df[naics_desc_col].str.lower().str.contains(pat, na=False)]
+        df = df[df["NAICS Code Description"].str.lower().str.contains(pat, na=False)]
+
+    # Only active businesses (no end date or end date in future)
+    if "Business End Date" in df.columns:
+        df["end"] = pd.to_datetime(df["Business End Date"], errors="coerce")
+        df = df[df["end"].isna() | (df["end"] > pd.Timestamp.now())]
 
     # Clip to neighborhoods
     df["neighborhood"] = df.apply(lambda r: in_any_neighborhood(r["lat"], r["lon"]), axis=1)
@@ -240,22 +237,21 @@ def process_businesses(raw: pd.DataFrame) -> list:
         print("    WARNING: No businesses matched filter — using mock data")
         return _mock_businesses()
 
-    # Build GeoJSON features with intensity = normalized count in 250m grid
     features = []
     for _, row in df.iterrows():
-        name_col = next((c for c in df.columns if "name" in c and "business" in c), "")
-        biz_name = str(row.get(name_col, "Service Business")) if name_col else "Service Business"
+        biz_name = str(row.get("DBA Name", row.get("Ownership Name", "Service Business")))
         features.append({
             "type": "Feature",
             "geometry": {"type": "Point", "coordinates": [row["lon"], row["lat"]]},
             "properties": {
                 "name": biz_name[:60],
                 "neighborhood": row["neighborhood"],
-                "intensity": 0.6,  # individual intensity; heatmap plugin aggregates spatially
+                "naics": str(row.get("NAICS Code Description", ""))[:50],
+                "intensity": 0.65,
             }
         })
 
-    print(f"    {len(features)} service businesses in 3 neighborhoods")
+    print(f"    {len(features)} active service businesses in 3 neighborhoods")
     return features
 
 
