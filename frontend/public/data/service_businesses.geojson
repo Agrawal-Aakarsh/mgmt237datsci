@@ -1,0 +1,4055 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41672903600332,
+          37.75713545802253
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5650175910214715
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39889928905538,
+          37.75964159403935
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.8060196924537468
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41767337478498,
+          37.75999391006441
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.6531530918111623
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41369253592234,
+          37.762141037994994
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.7032131728620175
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41389492822557,
+          37.7619398190408
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.789930662667714
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41696642800865,
+          37.753933325672634
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.7535594103255452
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41606323293772,
+          37.75824994118342
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.8834915510996848
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42364033664784,
+          37.756248287703905
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.49328769988706894
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41740629672655,
+          37.76324042631228
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.4556475060280888
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40392685021351,
+          37.767552936552065
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.7622356188201347
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.43014520391726,
+          37.76140950412552
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.7217368548728205
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41663976001607,
+          37.763768934435184
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.7312243787639362
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42719074741296,
+          37.76198559539768
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9170241401864664
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4222944644166,
+          37.74971529039755
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.42749463019339734
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40681363688456,
+          37.75868651914477
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.44787518615417654
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41041232475092,
+          37.75829879922363
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5667841618660553
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42217371093817,
+          37.754238087208684
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.6221085802701296
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40737235324195,
+          37.75919019027826
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9619927526274964
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42598874599902,
+          37.75308424474689
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5026831889188582
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42092217862799,
+          37.757531292665384
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.6276732650545886
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41594027476017,
+          37.76655806986466
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.7341698462647878
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.43263749620618,
+          37.75339005999797
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.8655999469277469
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41246762640658,
+          37.758201187924726
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5892718288354492
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40815843614455,
+          37.75754052111829
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9657458286010326
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42109403458643,
+          37.76171980660664
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.7932631991769281
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40147531891286,
+          37.74745224344783
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.6753111115524393
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40750697380712,
+          37.7575784353578
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.7368208804978904
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4017874207541,
+          37.75736397789817
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9386937301614862
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41084239011484,
+          37.754593581526855
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9985225638970662
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41526117399233,
+          37.755385080857366
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.42826982525484075
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40606644801262,
+          37.76450844668072
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.8752476186177784
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41329779244946,
+          37.75608097919478
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.628971571903922
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41529906592682,
+          37.765361649298285
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9826470265681709
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41616618916285,
+          37.758584650781565
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.8324330916161168
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42628447872794,
+          37.75490238594453
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5600951139715257
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41876623528653,
+          37.75615346721368
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.6608591504014629
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4078903579543,
+          37.743744764561455
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9255117642269164
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40325761644709,
+          37.75740589475255
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5071911283180789
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42555100699423,
+          37.7683492575789
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5790668748691797
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42550107822531,
+          37.75271721675506
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.4917035611297809
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42741289376636,
+          37.758586658083736
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.8671758871783349
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4150641196005,
+          37.75780073077581
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5944936342028039
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4121915948647,
+          37.77170058880109
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9272331266939106
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42246880170681,
+          37.760525029896534
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.43475509989651256
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.43180915938022,
+          37.768474325510226
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.4513920712407273
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41466704096686,
+          37.755736321765184
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.856361299154339
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42021649650418,
+          37.758312427110624
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.6851694268592388
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41741597739602,
+          37.75351982691833
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9234598246511545
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41179608154796,
+          37.754333851032094
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.723577653267675
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42164877937213,
+          37.75749428285633
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.587029774780537
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4154414817633,
+          37.76668861012097
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.6628600503487024
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41555973301993,
+          37.75497123411869
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5348184022189344
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40366615602414,
+          37.753798273804954
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5380688395579463
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4112293131047,
+          37.75842837642642
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.7786617743620594
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.393472047649,
+          37.75971909616789
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9157812401522479
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41182478400992,
+          37.76199263662279
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.8013866669777683
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40980622344861,
+          37.75871227492132
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9613085443484026
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41988386680504,
+          37.75187723643659
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.870771654574452
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42108010178562,
+          37.75937840876715
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.458158488537294
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4105934985969,
+          37.752283728138956
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.680214800822005
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42983025270208,
+          37.756823370246586
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9904991268195796
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40911537973008,
+          37.76296269441167
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.6035815632369779
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42077537183945,
+          37.76092855963316
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5141253450644869
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41167835971399,
+          37.75204329509573
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5671270868001643
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3923398968935,
+          37.75801653450289
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.6658784470320742
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42467295860943,
+          37.76288475350137
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.43035299771492874
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41508573151262,
+          37.7694095338583
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9813977543708508
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42367394142104,
+          37.76843474407977
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.4997866663623484
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41437516873549,
+          37.753855871924294
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.6406241755296715
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41148469874969,
+          37.76346358693329
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9911853062678355
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39757094493767,
+          37.756998018547314
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.673005020403486
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4033184922349,
+          37.744659795160196
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9972536136956283
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42046509535338,
+          37.749028201361355
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.4928780951644385
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.38980268442086,
+          37.75343122267498
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.7475081744897538
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41935029804476,
+          37.748386495443
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.43429916374448985
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42096550738768,
+          37.75187571993298
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9116319352289712
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3937345186305,
+          37.76638900854793
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.44806687914435217
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40263249231282,
+          37.76116557482472
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.805127532162454
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40996802259187,
+          37.75828149514504
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9341723884776625
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40156741800524,
+          37.758191689562764
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.7716289061992618
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40856590817236,
+          37.751058153634446
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.7136696293191753
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41769612879708,
+          37.76171938273392
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.8297150804736488
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40498716060486,
+          37.758427798050306
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.8030141337759829
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40670821622818,
+          37.75638360260124
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.8511186954486413
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41012602073538,
+          37.76396532686339
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9990726645126654
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41509566545429,
+          37.760339803778145
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5278925873602243
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39183828652229,
+          37.75666868585926
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9285185042118638
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42160714567594,
+          37.76218293577897
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.4946480994143392
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42848447069814,
+          37.76269909929025
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.76700665943557
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4161674119929,
+          37.76671316441202
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.4046938642912948
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4226967477788,
+          37.76007131625669
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.7980332289796463
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41701050507419,
+          37.76098792690845
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.46925720225146134
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40709204312022,
+          37.76395796202214
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5634089273888898
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42473341513121,
+          37.750454408591125
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5221583873964718
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42084811644706,
+          37.75487652934018
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.693119111289626
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42584061056941,
+          37.767614547148696
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.4553790806276401
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41128196175646,
+          37.753716951179484
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.4021274134526694
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4291132597549,
+          37.759130305828016
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5571731574606089
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42764765571042,
+          37.75758146137113
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.6566121513884076
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41475983263548,
+          37.760368849952734
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9298638359800858
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.422129485411,
+          37.7642041754139
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9007570119316101
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41780547421025,
+          37.755049300195516
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.4764673115692833
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39500620194839,
+          37.75340154350363
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.877673382932825
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.43143609771458,
+          37.76623187023354
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5260459230038524
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41034235209086,
+          37.758008257294904
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.8680697451228656
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.421795429002,
+          37.76257436333677
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.7723969060904277
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39596847113339,
+          37.76580722549538
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9187634177319783
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41771784005083,
+          37.768826194530476
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9288497227979946
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41246650597179,
+          37.767681604371255
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5993112807678572
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42258201707041,
+          37.767797621952724
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9184384170251676
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42231139907666,
+          37.75976080870477
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.8724247054812827
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40225896346071,
+          37.76746920446966
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.915155950802669
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.396858116594,
+          37.75990443100957
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.6761819408073653
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3982477761058,
+          37.75436767456591
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5365572924446622
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4140294971819,
+          37.76188736173659
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5969571707186239
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.43465322449963,
+          37.768311089298805
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.5674749956331229
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42284362622212,
+          37.75417995139534
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.988689812318956
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42033920978113,
+          37.74416550208024
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.4692050511108566
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41615979130127,
+          37.761698456818905
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.9775205894569333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41023218328903,
+          37.75772112539208
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Mission",
+        "intensity": 0.6607382551387866
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41231732688512,
+          37.78006712159471
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.763725311983686
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40284879947438,
+          37.77312945346467
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.7459528260979598
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.38315878826913,
+          37.780627181499916
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.4010147669311777
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40872645396054,
+          37.789880128907356
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.8316579994869073
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41986130814183,
+          37.78039721266467
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.6185328830687585
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39445409631692,
+          37.79169514211427
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.5981200216255579
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.38055979523568,
+          37.774929945923496
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.8318525578083702
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39218855773879,
+          37.77886006024125
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.6450357451715301
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39621783228802,
+          37.77552249564766
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.47637267943549194
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.38834210446406,
+          37.7643269997742
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.8063907671636398
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41151424319774,
+          37.79006186289745
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.5805699247393392
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40210144653057,
+          37.78078229176506
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.5721482301213563
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39526008207488,
+          37.77146868939176
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.7928233742218429
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39917075488104,
+          37.7725647301272
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.5282208405934602
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39767084216146,
+          37.76403174315654
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.8776148560760682
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39757794353639,
+          37.78262814928549
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.70927120594913
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41004019946125,
+          37.77614972683628
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.8910540787219985
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41993679553671,
+          37.78108551368439
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.534784399598373
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39946648173131,
+          37.78155901987723
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.5469055264470101
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39836486584231,
+          37.76561381328282
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.44369693751074146
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39333780243771,
+          37.77131316073954
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.5166611420438256
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41522587327268,
+          37.777910088884006
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.5463906637470634
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.403051330311,
+          37.78053045841925
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.8505786859710838
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40765219271228,
+          37.78147713637477
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.6550877163656406
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.37500510760206,
+          37.79004378720687
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.7107746502662444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3991805990055,
+          37.786757920871516
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.9090018084109959
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39617078435751,
+          37.76715024221812
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.8005466395518119
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40322697057958,
+          37.791731685518535
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.9700237650658936
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41242032495559,
+          37.78955220351536
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.8315643767655803
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40267874893283,
+          37.76593231967112
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.728723170366497
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4139172649712,
+          37.79154121740804
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.684804662093832
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39297105019612,
+          37.78065198517716
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.7825968620656938
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41649401146033,
+          37.78196325830474
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.7760490621890688
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39723798748153,
+          37.78050540878292
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.5714368905178915
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39156471335995,
+          37.7800448718159
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.7240913335110739
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39535111173181,
+          37.784743886867204
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.8163698873794314
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40620958690577,
+          37.78021173455741
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.6445596217999521
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4052913537976,
+          37.77300117474237
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.5241006337086461
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.38948175649422,
+          37.76578712087688
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.7504476485225351
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42428346281086,
+          37.77570671814373
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.8593567456708417
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40110892702704,
+          37.78036435971701
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.6110552816030949
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42551178966943,
+          37.781342305408664
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.9720582030820638
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39230121357008,
+          37.76940807762081
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.7276793858403034
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40711806400427,
+          37.77650006105909
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.5316529807728617
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40085734896238,
+          37.77921397924471
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.6016777262190295
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41302392947465,
+          37.77749316545619
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.4990268387221053
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40072411811119,
+          37.776906895307334
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.7733541765844388
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39997465389654,
+          37.78889260369534
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.7386351898148644
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39908222282665,
+          37.792312339333904
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.4814196923383386
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40108127071593,
+          37.778504251873045
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.6274623185128838
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39163191273575,
+          37.78269805823986
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.8567378247364162
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.38820209501289,
+          37.771311627412366
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.8991545710931635
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39703953196442,
+          37.780952798089956
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.4116299722300064
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41468189706058,
+          37.74756532022362
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.6099762062321104
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41893655661264,
+          37.77281218923162
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.7910527931463336
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4313246391758,
+          37.78152010726677
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.5196164094175197
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40111882284202,
+          37.78556251912012
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.47573258492452375
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4155234546324,
+          37.77600361743754
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.5307787245439022
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4214557449089,
+          37.7767373713058
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.5006734860206814
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4144311962646,
+          37.77062185317522
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.46871972282733865
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.43013954746819,
+          37.789727240231116
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.46485924979456394
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4003329873973,
+          37.78782822595686
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.8064083721102453
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40513388697238,
+          37.78876588335243
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.829008823029681
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39355268739529,
+          37.79188352449189
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.7763454373606267
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.38966399819651,
+          37.79203958762957
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.9101759434532778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40559589602474,
+          37.777718330780104
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.9903066109088028
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41285064782568,
+          37.78250445735201
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.6570268079408467
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3916467963676,
+          37.77447171598554
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.60473870491677
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4200818849242,
+          37.789709157678296
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.4633233223863992
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4061585527362,
+          37.792023844154045
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.8972243866014749
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41437371840361,
+          37.77873262517152
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.8402771824080351
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40404949887204,
+          37.78719923858371
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.8849195312840535
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40527682604196,
+          37.7720672423941
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.6613446958023366
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41141972744643,
+          37.78024777936186
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.9110278960115991
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40646615961886,
+          37.782654715547515
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.9289787104016631
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.38859416689043,
+          37.78134476466603
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.7661990225383124
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40000421939594,
+          37.77960104961433
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.9105717017874755
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39446209656174,
+          37.78329413635805
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.8786994140968579
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.38115089391319,
+          37.7721376037622
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.820710250199321
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40030910186874,
+          37.780812236372064
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.9688375466662187
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39218886910899,
+          37.79196322403673
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.6931467081092724
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4203569869068,
+          37.78162836064333
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.7875417398445714
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40077251707531,
+          37.766826309069444
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.455832010332803
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3838813915987,
+          37.78317887407899
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.5837236180780531
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40866192713351,
+          37.773105110547064
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.7185531586874607
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39303766902125,
+          37.76918128266859
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.5984747783175581
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41112384046187,
+          37.779143598924556
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.5508422057205649
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.39660340428172,
+          37.784799692414225
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.47173284475303173
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40654435798294,
+          37.76778388337914
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.5110899054625972
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.38849867750787,
+          37.782929873174936
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "SoMa",
+        "intensity": 0.834751000655831
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42507166417488,
+          37.77982568259412
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.569799221964973
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42167245921334,
+          37.77712094408042
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.5364898980895328
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4230850235779,
+          37.77528965545634
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.720481053560598
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4079533828445,
+          37.773353062487466
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.732015380079165
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42694902023152,
+          37.77432574288208
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.9210767183577664
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4233021811888,
+          37.76689153409668
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.7444385317757993
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42276436322744,
+          37.77076887549943
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.5106182022340491
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41947064794202,
+          37.78402683174477
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.6866375123594126
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4294589035921,
+          37.77677197437158
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.4444493021533839
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42544718417213,
+          37.77408765846987
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.48951855068419314
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42596422937001,
+          37.77185760222344
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.9963508736261321
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4170883669163,
+          37.7800034314407
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.7637905907457776
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42815156434085,
+          37.7757243759195
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.7135435210781307
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42201497190493,
+          37.770881894114446
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.9160999994957081
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42432061659548,
+          37.778408051590766
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.7726163926432892
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.43026073584767,
+          37.76993082411707
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.9685541201952268
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42001340785613,
+          37.775721907132294
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.7962568823152221
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42090672388862,
+          37.77636283180341
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.4450389213407008
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42388961992472,
+          37.779376607007464
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.756286717071738
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41979158630221,
+          37.7742559309548
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.82417349792742
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.43031515995642,
+          37.77371890678085
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.8124309520427457
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42886084779623,
+          37.78125381464545
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.7750348042985331
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.43585608768494,
+          37.77006596188955
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.655083379662527
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42639488853044,
+          37.76944755239385
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.9450468671275637
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42604702773362,
+          37.77571305253588
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.49955367353243485
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41467081501123,
+          37.772644868543246
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.7415242295914555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4209984431191,
+          37.77450480015509
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.8132067947272563
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.43763784978456,
+          37.772029033822854
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.7002833062707554
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42390422654962,
+          37.773363079950336
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.42391647051016784
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42180765260795,
+          37.77178838588078
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.5502207414472023
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41567328245138,
+          37.783588097971226
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.9015751683437088
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.43070154742323,
+          37.7662587002525
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.9997434501264708
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42819933516537,
+          37.77351278838592
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.4241390038867697
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.43076079265961,
+          37.775177622272395
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.7909056936602119
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42591089814135,
+          37.77718762267139
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.7511977751667127
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42922976626917,
+          37.77191783564979
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.45474544377629633
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41958867757454,
+          37.77292036020121
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.8020801057127113
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42818427536096,
+          37.77724154002122
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.8162042043900595
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40995514667325,
+          37.77270737477139
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.8881396208427836
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42604610660754,
+          37.77081047575952
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.5887102943021008
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.40975252808181,
+          37.77028942431086
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.6425050342004474
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42563613519135,
+          37.76313994513076
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.7945962318898774
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42563839805365,
+          37.77101655549847
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.5125495248367162
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4163022606638,
+          37.770657038253724
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.7752452452870053
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42804014902933,
+          37.77516929562644
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.729531783451199
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42682800297666,
+          37.778859045419374
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.8189500174733033
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41284747805945,
+          37.782776659016164
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.765323000249179
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42048453289924,
+          37.77515783878702
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.730503404201602
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42485581562964,
+          37.77332504565376
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.9953542836371317
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42747241314065,
+          37.77880064677855
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.47047968945373453
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.43012985114332,
+          37.777318809448516
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.8299619955950747
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42426718989036,
+          37.77180790029928
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.9008343673460166
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42455525950432,
+          37.77796688871467
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.7307590461282818
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41495048047764,
+          37.768278229863604
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.7049445349557364
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.43224181813157,
+          37.78080168263008
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.5657484416932246
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.43001726948717,
+          37.77603014756689
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.960549036209512
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4245404790824,
+          37.76759449170144
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.5697033899696959
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41638976728015,
+          37.77340227174439
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.9993413999376033
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.42377862975835,
+          37.77273593482546
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.7231483466223243
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.41771534142711,
+          37.77214786139174
+        ]
+      },
+      "properties": {
+        "name": "Service Business",
+        "neighborhood": "Hayes Valley",
+        "intensity": 0.7260580377752038
+      }
+    }
+  ]
+}

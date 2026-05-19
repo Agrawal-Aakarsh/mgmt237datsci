@@ -1,0 +1,46 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #0f1117;
+  color: #e8eaf0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#root {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Leaflet overrides */
+.leaflet-container {
+  background: #1a1d27;
+}
+
+.leaflet-popup-content-wrapper {
+  background: #1e2130;
+  color: #e8eaf0;
+  border: 1px solid #2e3350;
+  border-radius: 8px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.5);
+}
+
+.leaflet-popup-tip {
+  background: #1e2130;
+}
+
+.leaflet-popup-close-button {
+  color: #8892b0 !important;
+}
+
+.leaflet-control-zoom a {
+  background: #1e2130 !important;
+  color: #e8eaf0 !important;
+  border-color: #2e3350 !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background: #2e3350 !important;
+}

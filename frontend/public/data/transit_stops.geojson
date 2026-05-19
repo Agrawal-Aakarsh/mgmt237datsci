@@ -1,0 +1,175 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4197,
+          37.765
+        ]
+      },
+      "properties": {
+        "name": "16th St Mission",
+        "type": "Muni",
+        "neighborhood": "Mission",
+        "incident_count": 466,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4183,
+          37.7522
+        ]
+      },
+      "properties": {
+        "name": "24th St Mission",
+        "type": "Muni",
+        "neighborhood": "Mission",
+        "incident_count": 134,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4138,
+          37.7797
+        ]
+      },
+      "properties": {
+        "name": "Civic Center",
+        "type": "Muni",
+        "neighborhood": "SoMa",
+        "incident_count": 198,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4079,
+          37.7844
+        ]
+      },
+      "properties": {
+        "name": "Powell St",
+        "type": "Muni",
+        "neighborhood": "SoMa",
+        "incident_count": 221,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4013,
+          37.7893
+        ]
+      },
+      "properties": {
+        "name": "Montgomery St",
+        "type": "Muni",
+        "neighborhood": "SoMa",
+        "incident_count": 26,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4197,
+          37.765
+        ]
+      },
+      "properties": {
+        "name": "16th St Mission",
+        "type": "BART",
+        "neighborhood": "Mission",
+        "incident_count": 466,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4183,
+          37.7522
+        ]
+      },
+      "properties": {
+        "name": "24th St Mission",
+        "type": "BART",
+        "neighborhood": "Mission",
+        "incident_count": 134,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4138,
+          37.7797
+        ]
+      },
+      "properties": {
+        "name": "Civic Center",
+        "type": "BART",
+        "neighborhood": "SoMa",
+        "incident_count": 198,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4079,
+          37.7844
+        ]
+      },
+      "properties": {
+        "name": "Powell St",
+        "type": "BART",
+        "neighborhood": "SoMa",
+        "incident_count": 221,
+        "risk": "high"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4013,
+          37.7893
+        ]
+      },
+      "properties": {
+        "name": "Montgomery St",
+        "type": "BART",
+        "neighborhood": "SoMa",
+        "incident_count": 26,
+        "risk": "high"
+      }
+    }
+  ]
+}
