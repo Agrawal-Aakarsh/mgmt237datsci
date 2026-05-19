@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef } from 'react'
 import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
 
@@ -115,7 +115,7 @@ export default function Map({ layers, activeNeighborhood }) {
         radius: 25,
         blur: 20,
         maxZoom: 17,
-        gradient: { 0.0: 'transparent', 0.3: '#7c3aed', 0.6: '#f97316', 1.0: '#fbbf24' },
+        gradient: { 0.0: 'transparent', 0.4: '#0ea5e9', 0.7: '#38bdf8', 1.0: '#bae6fd' },
       }).addTo(map)
 
       // Layer 2 — Safety incident heatmap (red)
